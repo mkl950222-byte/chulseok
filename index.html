@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-nGg3UdsiVw8o8cutBQ+FOlLgWrFsOjTGI0qqXQW1R6Y='; style-src 'sha256-0bPKWpSlND/VZc3bbNFlNK1znl2ZUtqMnM6VSN9FLbI='; font-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-0TFP9oYdowr+gSLMOkTX6NCFcIFoK806enhr9Q9uCUg='; style-src 'sha256-0bPKWpSlND/VZc3bbNFlNK1znl2ZUtqMnM6VSN9FLbI='; font-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; form-action 'none'; base-uri 'none'">
 <title>고등부 출석</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
@@ -325,9 +325,10 @@ function line(s, days) {
 }
 const named = s => h('th', { scope: 'row', className: 'n' }, h('button', { type: 'button', ariaLabel: s.name + ' 이름과 반 고치기', onclick: () => card(s, s.cls, s.kind) }, s.name));
 const blank = (label, cls, kind) => h('th', { className: 'n' }, h('button', { type: 'button', ariaLabel: label, onclick: () => card(null, cls, kind) }));
-/* 선생님: 반 차례대로, 맡은 반이 없는 분과 빈칸은 맨 아래 */
+/* 선생님: 맨 위에 부장, 그다음 반 차례대로, 맡은 반이 없는 분과 빈칸은 맨 아래 */
+const HEAD = '부장';
 function buildStaff(cs, list) {
-  const days = cols(), known = cs.map(c => c.name), least = list.length + 1, n = size('*', least), free = list.filter(s => !known.includes(s.cls));
+  const days = cols(), known = [HEAD, ...cs.map(c => c.name)], least = list.length + 1, n = size('*', least), free = list.filter(s => !known.includes(s.cls));
   rows = []; sums = [];
   const body = (mine, head, blanks = 0) => h('tbody', {}, ...[...mine, ...Array(blanks).fill(null)].map((s, x) => {
     const first = x ? [] : [h('th', { scope: 'rowgroup', rowSpan: mine.length + blanks, className: 'cls' }, ...head)];
@@ -335,7 +336,7 @@ function buildStaff(cs, list) {
     const r = line(s, days); return h('tr', {}, ...first, named(s), ...r.bs.map(b => h('td', {}, b)), r.sum);
   }));
   const tds = [...days, 0].map(() => h('td')); sums.push({ who: list.map(s => s.id), tds });
-  const groups = cs.map(c => [c, list.filter(s => s.cls === c.name)]).filter(([, m]) => m.length).map(([c, m]) => body(m, [h('b', {}, c.name)]));
+  const groups = known.map(c => [c, list.filter(s => s.cls === c)]).filter(([, m]) => m.length).map(([c, m]) => body(m, [h('b', {}, c)]));
   $('main').className = 'staff'; document.body.style.setProperty('--n', n + 2);
   $('main').replaceChildren(h('table', { ariaLabel: '선생님 출결' },
     h('colgroup', {}, h('col', { className: 't1' }), h('col', { className: 't2' }), ...days.map(() => h('col')), h('col', { className: 't3' })),
@@ -461,7 +462,7 @@ const keep = s => { change(o => o.people[s.id] = s); draw(); soon(); };
 function card(s, cls, kind) {
   pick(null); now_ = s; kind_ = kind;
   $('chead').textContent = s ? '이름과 반 고치기' : kind ? '선생님 추가' : '학생 추가'; $('cname').value = s?.name ?? ''; $('cerr').hidden = true;
-  $('cclass').replaceChildren(...kind ? [h('option', { value: '' }, '맡은 반 없음')] : [], ...S.data.classes.map(c => h('option', { value: c.name }, c.name))); $('cclass').value = cls; if ($('cclass').selectedIndex < 0) $('cclass').selectedIndex = 0;
+  $('cclass').replaceChildren(...kind ? [h('option', { value: '' }, '맡은 반 없음'), h('option', { value: HEAD }, HEAD)] : [], ...S.data.classes.map(c => h('option', { value: c.name }, c.name))); $('cclass').value = cls; if ($('cclass').selectedIndex < 0) $('cclass').selectedIndex = 0;
   $('csex').hidden = !!kind || !!s?.sex; for (const x of document.querySelectorAll('#csex input')) x.checked = false;
   $('cdrop').hidden = !s; $('cdrop').textContent = month + '월부터 명단에서 빼기';
   $('card').showModal(); $('cname').focus();
