@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-SfXLWcMYnFGhWX8MCl1qq7sY88bHrHAT79pF+IeJudo='; style-src 'sha256-244aLsfocAT2ZYSOfWs28UUEC/pfMOWyCnb0VEyuDck='; font-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-nGg3UdsiVw8o8cutBQ+FOlLgWrFsOjTGI0qqXQW1R6Y='; style-src 'sha256-0bPKWpSlND/VZc3bbNFlNK1znl2ZUtqMnM6VSN9FLbI='; font-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; form-action 'none'; base-uri 'none'">
 <title>고등부 출석</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
@@ -22,8 +22,8 @@
 <link rel="preload" href="ns-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="ns-700.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:NanumSquare;font-weight:400;font-display:swap;src:url(nanumsquare-regular.woff2) format("woff2")}
 @font-face{font-family:NanumSquare;font-weight:700;font-display:swap;src:url(nanumsquare-bold.woff2) format("woff2")}
-@font-face{font-family:NanumSquare;font-weight:400;font-display:swap;src:url(ns-400.woff2) format("woff2");unicode-range:U+20-7E,U+AC00,U+AC04,U+AC10-AC12,U+AC15,U+AC19,U+AC1C,U+AC70,U+AC74,U+AC83,U+AC8C,U+ACA8,U+ACAC,U+ACB0,U+ACB8,U+ACBD,U+ACC4,U+ACE0,U+ACE7-ACE8,U+ACF1,U+ACF5,U+ACFC-ACFD,U+AD00,U+AD11,U+AD50,U+AD6C-AD6D,U+AD70,U+AD8C,U+ADC0,U+ADDC,U+ADE0,U+ADF8-ADF9,U+ADFC,U+AE00,U+AE08,U+AE30,U+AE38,U+AE40,U+AE4C,U+AFBC,U+B098,U+B09C,U+B0A0,U+B0A8,U+B0AE,U+B0B4,U+B108,U+B118,U+B123,U+B137,U+B144,U+B155,U+B178,U+B192,U+B204,U+B20C,U+B215,U+B274,U+B290,U+B294,U+B2A5,U+B2C8,U+B2D8,U+B2E4,U+B2E8,U+B2EB-B2EC,U+B2F4-B2F5,U+B2F9,U+B2FF-B300,U+B355,U+B370,U+B3C4,U+B3C8,U+B3CC,U+B3D9,U+B410,U+B418,U+B41C,U+B428,U+B450,U+B454,U+B461,U+B4A4,U+B4DC-B4DD,U+B4E4,U+B4F1,U+B530,U+B54C,U+B5A0,U+B5BC,U+B6F0,U+B744,U+B77C-B77D,U+B780,U+B798,U+B7C9,U+B7EC,U+B7FC,U+B800,U+B824,U+B828,U+B82C,U+B839,U+B840,U+B85C-B85D,U+B8E1,U+B8E8,U+B958,U+B95C,U+B960,U+B96D,U+B974,U+B978,U+B97C,U+B984-B985,U+B989,U+B9AC,U+B9B0,U+B9BC-B9BD,U+B9BF,U+B9C8-B9C9,U+B9CC,U+B9DD-B9DE,U+B9E4,U+B9E8,U+B9F9,U+BA3C,U+BA54,U+BA74,U+BA85,U+BAA8-BAA9,U+BABB,U+BB34-BB35,U+BB38,U+BB3C,U+BBF8,U+BBFC,U+BC14-BC16,U+BC18,U+BC1B-BC1C,U+BC29,U+BC30-BC31,U+BC88,U+BC94-BC95,U+BCBD,U+BCC0,U+BCC4,U+BCD1,U+BCF4-BCF5,U+BCF8,U+BD04,U+BD09,U+BD80,U+BD84,U+BD88,U+BD95,U+BD99,U+BE0C,U+BE14,U+BE44,U+BE48,U+BE59,U+BE5B,U+BE7C,U+BE90,U+C0AC,U+C0B0,U+C0BC,U+C0C1,U+C0C8-C0C9,U+C0D8,U+C0DD,U+C11C-C11D,U+C120,U+C124,U+C12D,U+C131,U+C138,U+C140,U+C18C-C18D,U+C190,U+C194,U+C19C,U+C1A1,U+C1E0,U+C218-C219,U+C21C,U+C22D,U+C2AC,U+C2B5,U+C2B9,U+C2DC-C2DD,U+C2E0,U+C2E4,U+C2EC,U+C30D,U+C4F0,U+C544-C545,U+C548,U+C54A,U+C54C,U+C554-C555,U+C560,U+C564,U+C571,U+C57C-C57D,U+C591,U+C5B4-C5B5,U+C5B8,U+C5BC,U+C5C4-C5C6,U+C5C8,U+C5D0-C5D1,U+C5EC,U+C5F0,U+C5F4,U+C5FC-C5FD,U+C601,U+C606,U+C608,U+C624-C625,U+C628,U+C62C,U+C635,U+C640,U+C644,U+C654-C655,U+C678,U+C67C,U+C694,U+C6A9,U+C6B0-C6B1,U+C6B4,U+C6B8,U+C6C5,U+C6D0,U+C6D4,U+C6F9,U+C704,U+C717,U+C720-C721,U+C724,U+C728,U+C73C,U+C740,U+C744,U+C74C,U+C751,U+C758,U+C774-C775,U+C778,U+C77C-C77D,U+C784-C785,U+C788,U+C78E,U+C790,U+C794,U+C7A0,U+C7A5,U+C7AC,U+C800-C801,U+C804,U+C808,U+C810,U+C815,U+C81C,U+C870,U+C885,U+C88C,U+C8C4,U+C8FC-C8FD,U+C900,U+C904,U+C911,U+C990,U+C99D,U+C9C0-C9C1,U+C9C4,U+C9C8,U+C9D1,U+CABD,U+CC28,U+CC2C,U+CC38,U+CC3D-CC3E,U+CC44,U+CC98,U+CC9C,U+CCA0,U+CCAD,U+CCB4,U+CD08,U+CD1D,U+CD5C,U+CD94-CD95,U+CD98,U+CD9C,U+CDA9,U+CDB0,U+CDE8,U+CE35,U+CE58,U+CE5C,U+CE60,U+CE68,U+CE74,U+CE78,U+CF1C,U+D06C,U+D0C1,U+D0C4,U+D0D0,U+D0D5,U+D0DC-D0DD,U+D0ED,U+D130,U+D1A0-D1A1,U+D1B5,U+D1F4,U+D22C,U+D2B8-D2B9,U+D30C,U+D310,U+D314,U+D328,U+D398,U+D3B8,U+D3BC,U+D3C9,U+D3EC,U+D3F0,U+D3F4,U+D45C,U+D488,U+D48D,U+D53C,U+D544,U+D558-D559,U+D55C,U+D560,U+D568-D569,U+D56D,U+D574-D575,U+D588-D589,U+D5A5,U+D5C8,U+D5CC,U+D601,U+D604,U+D611,U+D614-D615,U+D61C,U+D638,U+D63C,U+D640,U+D648,U+D64D,U+D654-D655,U+D658,U+D65C,U+D669,U+D68C-D68D,U+D6A1,U+D6A8,U+D6C4,U+D6C8,U+D718,U+D734,U+D754,U+D760-D761,U+D765,U+D76C,U+D788,U+D78C,U+D798}
-@font-face{font-family:NanumSquare;font-weight:700;font-display:swap;src:url(ns-700.woff2) format("woff2");unicode-range:U+20-7E,U+AC00,U+AC04,U+AC10-AC12,U+AC15,U+AC19,U+AC1C,U+AC70,U+AC74,U+AC83,U+AC8C,U+ACA8,U+ACAC,U+ACB0,U+ACB8,U+ACBD,U+ACC4,U+ACE0,U+ACE7-ACE8,U+ACF1,U+ACF5,U+ACFC-ACFD,U+AD00,U+AD11,U+AD50,U+AD6C-AD6D,U+AD70,U+AD8C,U+ADC0,U+ADDC,U+ADE0,U+ADF8-ADF9,U+ADFC,U+AE00,U+AE08,U+AE30,U+AE38,U+AE40,U+AE4C,U+AFBC,U+B098,U+B09C,U+B0A0,U+B0A8,U+B0AE,U+B0B4,U+B108,U+B118,U+B123,U+B137,U+B144,U+B155,U+B178,U+B192,U+B204,U+B20C,U+B215,U+B274,U+B290,U+B294,U+B2A5,U+B2C8,U+B2D8,U+B2E4,U+B2E8,U+B2EB-B2EC,U+B2F4-B2F5,U+B2F9,U+B2FF-B300,U+B355,U+B370,U+B3C4,U+B3C8,U+B3CC,U+B3D9,U+B410,U+B418,U+B41C,U+B428,U+B450,U+B454,U+B461,U+B4A4,U+B4DC-B4DD,U+B4E4,U+B4F1,U+B530,U+B54C,U+B5A0,U+B5BC,U+B6F0,U+B744,U+B77C-B77D,U+B780,U+B798,U+B7C9,U+B7EC,U+B7FC,U+B800,U+B824,U+B828,U+B82C,U+B839,U+B840,U+B85C-B85D,U+B8E1,U+B8E8,U+B958,U+B95C,U+B960,U+B96D,U+B974,U+B978,U+B97C,U+B984-B985,U+B989,U+B9AC,U+B9B0,U+B9BC-B9BD,U+B9BF,U+B9C8-B9C9,U+B9CC,U+B9DD-B9DE,U+B9E4,U+B9E8,U+B9F9,U+BA3C,U+BA54,U+BA74,U+BA85,U+BAA8-BAA9,U+BABB,U+BB34-BB35,U+BB38,U+BB3C,U+BBF8,U+BBFC,U+BC14-BC16,U+BC18,U+BC1B-BC1C,U+BC29,U+BC30-BC31,U+BC88,U+BC94-BC95,U+BCBD,U+BCC0,U+BCC4,U+BCD1,U+BCF4-BCF5,U+BCF8,U+BD04,U+BD09,U+BD80,U+BD84,U+BD88,U+BD95,U+BD99,U+BE0C,U+BE14,U+BE44,U+BE48,U+BE59,U+BE5B,U+BE7C,U+BE90,U+C0AC,U+C0B0,U+C0BC,U+C0C1,U+C0C8-C0C9,U+C0D8,U+C0DD,U+C11C-C11D,U+C120,U+C124,U+C12D,U+C131,U+C138,U+C140,U+C18C-C18D,U+C190,U+C194,U+C19C,U+C1A1,U+C1E0,U+C218-C219,U+C21C,U+C22D,U+C2AC,U+C2B5,U+C2B9,U+C2DC-C2DD,U+C2E0,U+C2E4,U+C2EC,U+C30D,U+C4F0,U+C544-C545,U+C548,U+C54A,U+C54C,U+C554-C555,U+C560,U+C564,U+C571,U+C57C-C57D,U+C591,U+C5B4-C5B5,U+C5B8,U+C5BC,U+C5C4-C5C6,U+C5C8,U+C5D0-C5D1,U+C5EC,U+C5F0,U+C5F4,U+C5FC-C5FD,U+C601,U+C606,U+C608,U+C624-C625,U+C628,U+C62C,U+C635,U+C640,U+C644,U+C654-C655,U+C678,U+C67C,U+C694,U+C6A9,U+C6B0-C6B1,U+C6B4,U+C6B8,U+C6C5,U+C6D0,U+C6D4,U+C6F9,U+C704,U+C717,U+C720-C721,U+C724,U+C728,U+C73C,U+C740,U+C744,U+C74C,U+C751,U+C758,U+C774-C775,U+C778,U+C77C-C77D,U+C784-C785,U+C788,U+C78E,U+C790,U+C794,U+C7A0,U+C7A5,U+C7AC,U+C800-C801,U+C804,U+C808,U+C810,U+C815,U+C81C,U+C870,U+C885,U+C88C,U+C8C4,U+C8FC-C8FD,U+C900,U+C904,U+C911,U+C990,U+C99D,U+C9C0-C9C1,U+C9C4,U+C9C8,U+C9D1,U+CABD,U+CC28,U+CC2C,U+CC38,U+CC3D-CC3E,U+CC44,U+CC98,U+CC9C,U+CCA0,U+CCAD,U+CCB4,U+CD08,U+CD1D,U+CD5C,U+CD94-CD95,U+CD98,U+CD9C,U+CDA9,U+CDB0,U+CDE8,U+CE35,U+CE58,U+CE5C,U+CE60,U+CE68,U+CE74,U+CE78,U+CF1C,U+D06C,U+D0C1,U+D0C4,U+D0D0,U+D0D5,U+D0DC-D0DD,U+D0ED,U+D130,U+D1A0-D1A1,U+D1B5,U+D1F4,U+D22C,U+D2B8-D2B9,U+D30C,U+D310,U+D314,U+D328,U+D398,U+D3B8,U+D3BC,U+D3C9,U+D3EC,U+D3F0,U+D3F4,U+D45C,U+D488,U+D48D,U+D53C,U+D544,U+D558-D559,U+D55C,U+D560,U+D568-D569,U+D56D,U+D574-D575,U+D588-D589,U+D5A5,U+D5C8,U+D5CC,U+D601,U+D604,U+D611,U+D614-D615,U+D61C,U+D638,U+D63C,U+D640,U+D648,U+D64D,U+D654-D655,U+D658,U+D65C,U+D669,U+D68C-D68D,U+D6A1,U+D6A8,U+D6C4,U+D6C8,U+D718,U+D734,U+D754,U+D760-D761,U+D765,U+D76C,U+D788,U+D78C,U+D798}
+@font-face{font-family:NanumSquare;font-weight:400;font-display:swap;src:url(ns-400.woff2) format("woff2");unicode-range:U+20-7E,U+AC00,U+AC04,U+AC10-AC12,U+AC15,U+AC19,U+AC1C,U+AC70,U+AC74,U+AC83,U+AC8C,U+ACA8,U+ACAC,U+ACB0,U+ACB8,U+ACBD,U+ACC4,U+ACE0,U+ACE7-ACE8,U+ACF1,U+ACF5,U+ACFC-ACFD,U+AD00,U+AD11,U+AD50,U+AD6C-AD6D,U+AD70,U+AD8C,U+ADC0,U+ADDC,U+ADE0,U+ADF8-ADF9,U+ADFC,U+AE00,U+AE08,U+AE30,U+AE38,U+AE40,U+AE4C,U+AFBC,U+B098,U+B09C,U+B0A0,U+B0A8,U+B0AE,U+B0B4,U+B108,U+B118,U+B123,U+B137,U+B144,U+B155,U+B178,U+B192,U+B204,U+B20C,U+B215,U+B274,U+B290,U+B294,U+B298,U+B2A5,U+B2C8,U+B2D8,U+B2E4,U+B2E8,U+B2EB-B2EC,U+B2F4-B2F5,U+B2F9,U+B2FF-B300,U+B354-B355,U+B370,U+B3C4,U+B3C8,U+B3CC,U+B3D9,U+B410,U+B418,U+B41C,U+B428,U+B450,U+B454,U+B461,U+B4A4,U+B4DC-B4DD,U+B4E4,U+B4F1,U+B530,U+B54C,U+B5A0,U+B5BC,U+B6F0,U+B744,U+B77C-B77D,U+B780,U+B78C,U+B798,U+B7C9,U+B7EC,U+B7FC,U+B800,U+B824,U+B828,U+B82C,U+B839,U+B840,U+B85C-B85D,U+B8E1,U+B8E8,U+B958,U+B95C,U+B960,U+B96D,U+B974,U+B978,U+B97C,U+B984-B985,U+B989,U+B9AC,U+B9B0,U+B9BC-B9BD,U+B9BF,U+B9C8-B9C9,U+B9CC,U+B9DD-B9DE,U+B9E1,U+B9E4,U+B9E8,U+B9F9,U+BA3C,U+BA54,U+BA74,U+BA85,U+BAA8-BAA9,U+BABB,U+BB34-BB35,U+BB38,U+BB3C,U+BBF8,U+BBFC,U+BC11,U+BC14-BC16,U+BC18,U+BC1B-BC1C,U+BC29,U+BC30-BC31,U+BC88,U+BC94-BC95,U+BCBD,U+BCC0,U+BCC4,U+BCD1,U+BCF4-BCF5,U+BCF8,U+BD04,U+BD09,U+BD80,U+BD84,U+BD88,U+BD95,U+BD99,U+BE0C,U+BE14,U+BE44,U+BE48,U+BE59,U+BE5B,U+BE7C,U+BE84,U+BE90,U+C0AC,U+C0B0,U+C0BC,U+C0C1,U+C0C8-C0C9,U+C0D8,U+C0DD,U+C11C-C11D,U+C120,U+C124,U+C12D,U+C131,U+C138,U+C140,U+C18C-C18D,U+C190,U+C194,U+C19C,U+C1A1,U+C1E0,U+C218-C219,U+C21C,U+C22D,U+C2AC,U+C2B5,U+C2B9,U+C2DC-C2DD,U+C2E0,U+C2E4,U+C2EC,U+C30D,U+C4F0,U+C544-C545,U+C548,U+C54A,U+C54C,U+C554-C555,U+C560,U+C564,U+C571,U+C57C-C57D,U+C591,U+C5B4-C5B5,U+C5B8,U+C5BC,U+C5C4-C5C6,U+C5C8,U+C5D0-C5D1,U+C5EC,U+C5F0,U+C5F4,U+C5FC-C5FD,U+C601,U+C606,U+C608,U+C624-C625,U+C628,U+C62C,U+C635,U+C640,U+C644,U+C654-C655,U+C678,U+C67C,U+C694,U+C6A9,U+C6B0-C6B1,U+C6B4,U+C6B8,U+C6C5,U+C6D0,U+C6D4,U+C6F9,U+C704,U+C717,U+C720-C721,U+C724,U+C728,U+C73C,U+C740,U+C744,U+C74C,U+C751,U+C758,U+C774-C775,U+C778,U+C77C-C77D,U+C784-C785,U+C788,U+C78E,U+C790,U+C794,U+C7A0,U+C7A5,U+C7AC,U+C800-C801,U+C804,U+C808,U+C810,U+C815,U+C81C,U+C870,U+C885,U+C88C,U+C8C4,U+C8FC-C8FD,U+C900,U+C904,U+C911,U+C990,U+C99D,U+C9C0-C9C1,U+C9C4,U+C9C8,U+C9D1,U+CABD,U+CC28,U+CC2C,U+CC38,U+CC3D-CC3E,U+CC44,U+CC98,U+CC9C,U+CCA0,U+CCAD,U+CCB4,U+CD08,U+CD1D,U+CD5C,U+CD94-CD95,U+CD98,U+CD9C,U+CDA9,U+CDB0,U+CDE8,U+CE35,U+CE58,U+CE5C,U+CE60,U+CE68,U+CE74,U+CE78,U+CF1C,U+D06C,U+D0C1,U+D0C4,U+D0D0,U+D0D5,U+D0DC-D0DD,U+D0ED,U+D130,U+D1A0-D1A1,U+D1B5,U+D1F4,U+D22C,U+D2B8-D2B9,U+D30C,U+D310,U+D314,U+D328,U+D398,U+D3B8,U+D3BC,U+D3C9,U+D3EC,U+D3F0,U+D3F4,U+D45C,U+D488,U+D48D,U+D53C,U+D544,U+D558-D559,U+D55C,U+D560,U+D568-D569,U+D56D,U+D574-D575,U+D588-D589,U+D5A5,U+D5C8,U+D5CC,U+D601,U+D604,U+D611,U+D614-D615,U+D61C,U+D638,U+D63C,U+D640,U+D648,U+D64D,U+D654-D655,U+D658,U+D65C,U+D669,U+D68C-D68D,U+D6A1,U+D6A8,U+D6C4,U+D6C8,U+D718,U+D734,U+D754,U+D760-D761,U+D765,U+D76C,U+D788,U+D78C,U+D798}
+@font-face{font-family:NanumSquare;font-weight:700;font-display:swap;src:url(ns-700.woff2) format("woff2");unicode-range:U+20-7E,U+AC00,U+AC04,U+AC10-AC12,U+AC15,U+AC19,U+AC1C,U+AC70,U+AC74,U+AC83,U+AC8C,U+ACA8,U+ACAC,U+ACB0,U+ACB8,U+ACBD,U+ACC4,U+ACE0,U+ACE7-ACE8,U+ACF1,U+ACF5,U+ACFC-ACFD,U+AD00,U+AD11,U+AD50,U+AD6C-AD6D,U+AD70,U+AD8C,U+ADC0,U+ADDC,U+ADE0,U+ADF8-ADF9,U+ADFC,U+AE00,U+AE08,U+AE30,U+AE38,U+AE40,U+AE4C,U+AFBC,U+B098,U+B09C,U+B0A0,U+B0A8,U+B0AE,U+B0B4,U+B108,U+B118,U+B123,U+B137,U+B144,U+B155,U+B178,U+B192,U+B204,U+B20C,U+B215,U+B274,U+B290,U+B294,U+B298,U+B2A5,U+B2C8,U+B2D8,U+B2E4,U+B2E8,U+B2EB-B2EC,U+B2F4-B2F5,U+B2F9,U+B2FF-B300,U+B354-B355,U+B370,U+B3C4,U+B3C8,U+B3CC,U+B3D9,U+B410,U+B418,U+B41C,U+B428,U+B450,U+B454,U+B461,U+B4A4,U+B4DC-B4DD,U+B4E4,U+B4F1,U+B530,U+B54C,U+B5A0,U+B5BC,U+B6F0,U+B744,U+B77C-B77D,U+B780,U+B78C,U+B798,U+B7C9,U+B7EC,U+B7FC,U+B800,U+B824,U+B828,U+B82C,U+B839,U+B840,U+B85C-B85D,U+B8E1,U+B8E8,U+B958,U+B95C,U+B960,U+B96D,U+B974,U+B978,U+B97C,U+B984-B985,U+B989,U+B9AC,U+B9B0,U+B9BC-B9BD,U+B9BF,U+B9C8-B9C9,U+B9CC,U+B9DD-B9DE,U+B9E1,U+B9E4,U+B9E8,U+B9F9,U+BA3C,U+BA54,U+BA74,U+BA85,U+BAA8-BAA9,U+BABB,U+BB34-BB35,U+BB38,U+BB3C,U+BBF8,U+BBFC,U+BC11,U+BC14-BC16,U+BC18,U+BC1B-BC1C,U+BC29,U+BC30-BC31,U+BC88,U+BC94-BC95,U+BCBD,U+BCC0,U+BCC4,U+BCD1,U+BCF4-BCF5,U+BCF8,U+BD04,U+BD09,U+BD80,U+BD84,U+BD88,U+BD95,U+BD99,U+BE0C,U+BE14,U+BE44,U+BE48,U+BE59,U+BE5B,U+BE7C,U+BE84,U+BE90,U+C0AC,U+C0B0,U+C0BC,U+C0C1,U+C0C8-C0C9,U+C0D8,U+C0DD,U+C11C-C11D,U+C120,U+C124,U+C12D,U+C131,U+C138,U+C140,U+C18C-C18D,U+C190,U+C194,U+C19C,U+C1A1,U+C1E0,U+C218-C219,U+C21C,U+C22D,U+C2AC,U+C2B5,U+C2B9,U+C2DC-C2DD,U+C2E0,U+C2E4,U+C2EC,U+C30D,U+C4F0,U+C544-C545,U+C548,U+C54A,U+C54C,U+C554-C555,U+C560,U+C564,U+C571,U+C57C-C57D,U+C591,U+C5B4-C5B5,U+C5B8,U+C5BC,U+C5C4-C5C6,U+C5C8,U+C5D0-C5D1,U+C5EC,U+C5F0,U+C5F4,U+C5FC-C5FD,U+C601,U+C606,U+C608,U+C624-C625,U+C628,U+C62C,U+C635,U+C640,U+C644,U+C654-C655,U+C678,U+C67C,U+C694,U+C6A9,U+C6B0-C6B1,U+C6B4,U+C6B8,U+C6C5,U+C6D0,U+C6D4,U+C6F9,U+C704,U+C717,U+C720-C721,U+C724,U+C728,U+C73C,U+C740,U+C744,U+C74C,U+C751,U+C758,U+C774-C775,U+C778,U+C77C-C77D,U+C784-C785,U+C788,U+C78E,U+C790,U+C794,U+C7A0,U+C7A5,U+C7AC,U+C800-C801,U+C804,U+C808,U+C810,U+C815,U+C81C,U+C870,U+C885,U+C88C,U+C8C4,U+C8FC-C8FD,U+C900,U+C904,U+C911,U+C990,U+C99D,U+C9C0-C9C1,U+C9C4,U+C9C8,U+C9D1,U+CABD,U+CC28,U+CC2C,U+CC38,U+CC3D-CC3E,U+CC44,U+CC98,U+CC9C,U+CCA0,U+CCAD,U+CCB4,U+CD08,U+CD1D,U+CD5C,U+CD94-CD95,U+CD98,U+CD9C,U+CDA9,U+CDB0,U+CDE8,U+CE35,U+CE58,U+CE5C,U+CE60,U+CE68,U+CE74,U+CE78,U+CF1C,U+D06C,U+D0C1,U+D0C4,U+D0D0,U+D0D5,U+D0DC-D0DD,U+D0ED,U+D130,U+D1A0-D1A1,U+D1B5,U+D1F4,U+D22C,U+D2B8-D2B9,U+D30C,U+D310,U+D314,U+D328,U+D398,U+D3B8,U+D3BC,U+D3C9,U+D3EC,U+D3F0,U+D3F4,U+D45C,U+D488,U+D48D,U+D53C,U+D544,U+D558-D559,U+D55C,U+D560,U+D568-D569,U+D56D,U+D574-D575,U+D588-D589,U+D5A5,U+D5C8,U+D5CC,U+D601,U+D604,U+D611,U+D614-D615,U+D61C,U+D638,U+D63C,U+D640,U+D648,U+D64D,U+D654-D655,U+D658,U+D65C,U+D669,U+D68C-D68D,U+D6A1,U+D6A8,U+D6C4,U+D6C8,U+D718,U+D734,U+D754,U+D760-D761,U+D765,U+D76C,U+D788,U+D78C,U+D798}
 :root{--navy:#1f3a5f;--edge:#3e5877;--line:#c3cdd8;--sky:#dce8f5;--pale:#f3f7fb;--ink:#1a1a1a;--soft:#5f6b78;--red:#a8321f;--ring:#2c6fc4}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
@@ -41,7 +41,11 @@ h1,h2,p{margin:0}
 #home::after{content:"";position:absolute;inset:-7px 0}
 #home:active{background:#142943}
 h1{padding:2px 0 16px;text-align:center;font-size:clamp(23px,6.6vw,30px);line-height:1.25;letter-spacing:-.02em;color:#111}
-#months{display:grid;grid-template-columns:repeat(12,1fr);border:solid var(--edge);border-width:1px 0 1px 1px;margin-bottom:12px}
+#pages,#months{display:grid;grid-template-columns:repeat(12,1fr);border:solid var(--edge);border-width:1px 0 1px 1px}
+#pages{grid-template-columns:1fr 1fr;margin-bottom:8px}
+.top{margin-bottom:12px}
+#pages button{height:44px;padding:0;border:0;border-right:1px solid var(--edge);background:#fff;font-size:16px;color:var(--navy)}
+#pages [aria-pressed=true]{background:var(--navy);color:#fff;font-weight:700}
 #months button{height:44px;padding:0;border:0;border-right:1px solid var(--line);background:#fff;font-size:12.5px;letter-spacing:-.05em;color:var(--navy);white-space:nowrap}
 #months button:last-child{border-right-color:var(--edge)}
 #months [aria-pressed=true]{background:var(--navy);color:#fff;font-weight:700}
@@ -49,6 +53,7 @@ main{display:grid;gap:14px;padding-bottom:calc(40px + env(safe-area-inset-bottom
 body.typing main{padding-bottom:220px}
 table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;border:solid var(--edge);border-width:1px 1px 0;font-variant-numeric:tabular-nums;text-align:center}
 .w1{width:13.5%}.w2{width:16%}.w3{width:9%}.w4{width:13.5%}
+.t1{width:18%}.t2{width:19%}.t3{width:12%}
 th,td{height:44px;padding:0;border:solid var(--line);border-width:0 1px 1px 0;font-weight:400;font-size:14px}
 tr>:last-child{border-right:0}
 thead th{position:sticky;top:env(safe-area-inset-top);z-index:1;height:36px;background:var(--sky);border-bottom-color:var(--edge);color:var(--navy);font-size:13px;font-weight:700;letter-spacing:-.03em}
@@ -56,6 +61,10 @@ tbody tr:last-child>*,.cls{border-bottom-color:var(--edge)}
 .cls{padding:0 2px;border-right-color:var(--line);color:var(--navy);line-height:1.35}
 .cls b{display:block;font-size:16px;letter-spacing:-.03em}
 .cls span{display:block;margin-top:5px;color:var(--soft);font-size:11.5px;letter-spacing:-.04em}
+.more{position:relative;display:block;width:calc(100% - 4px);max-width:76px;margin:10px auto 0;padding:5px 2px 4px;border:1px solid var(--line);border-radius:3px;background:#fff;color:var(--navy);font-size:12px;line-height:1.25;letter-spacing:-.04em}
+.more::after{content:"";position:absolute;inset:-5px -2px}
+.more:active{background:var(--sky)}
+.more:first-child{margin-top:0}
 td button,.n button{display:block;width:100%;height:43px;padding:0;border:0;background:none}
 .n button{font-size:15.5px;letter-spacing:-.02em;white-space:nowrap}
 .c{font-size:18px;font-weight:700;color:var(--navy)}
@@ -128,7 +137,7 @@ dialog::backdrop{background:#14243a80}
 /* Mac과 눕힌 태블릿: 엑셀처럼 좌우 두 표 */
 @media(min-width:1000px),(min-width:900px) and (pointer:fine){
  .wrap{padding-inline:24px}
- #months{margin-bottom:14px}
+ .top{display:grid;grid-template-columns:200px 1fr;gap:18px;margin-bottom:14px}#pages{margin:0}
  main{grid-template-columns:1fr 1fr;gap:10px 18px;align-items:start}
  .w1{width:19%}.w2{width:14.8%}.w3{width:8.6%}.w4{width:15.2%}
  th,td,thead th,.foot>:not(.cls){height:var(--row)}
@@ -140,21 +149,23 @@ dialog::backdrop{background:#14243a80}
  .foot>th:not(.cls){font-size:13px;letter-spacing:-.02em}
  .v button{padding:0 3px;font-size:12px}.v span{-webkit-line-clamp:1}
  .all{grid-column:2}
+ main.staff{grid-template-columns:minmax(0,640px);justify-content:center}
+ .more{margin-top:7px;padding:3px 2px 2px;max-width:70px}.cls .more{font-size:12px}
  :root{--row:42px}
 }
-/* Mac: 창 높이에 맞춰 줄 높이를 정해 한 달이 한 화면에 들어오게 한다(줄은 모두 28개) */
+/* Mac: 창 높이에 맞춰 줄 높이를 정해 한 달이 한 화면에 들어오게 한다(줄 수 --n은 app.js가 넣는다) */
 @media(min-width:900px) and (pointer:fine){
- :root{--row:clamp(23px,calc((100vh - 128px)/28),34px)}
+ body{--row:clamp(23px,calc((100vh - 128px)/var(--n,28)),34px)}
  .bar{position:relative;z-index:2;height:46px;margin-bottom:-46px}
  #state{max-width:calc(50% - 170px)}
  h1{padding:7px 0 10px;font-size:26px}
- #months{margin-bottom:12px}#months button{height:32px}
+ .top{margin-bottom:12px}#months button,#pages button{height:32px}#pages button{font-size:15px}
  main{padding-bottom:10px}
  #gate{padding-top:96px}
  #home{height:30px;font-size:13.5px}#home:hover{background:#142943}
- .c:hover,.n button:hover,.v button:hover{background:var(--pale)}.c.on:hover{background:var(--sky)}
+ .c:hover,.n button:hover,.v button:hover,.more:hover{background:var(--pale)}.c.on:hover{background:var(--sky)}
 }
-@supports(height:round(down,1.5px,1px)){@media(min-width:900px) and (pointer:fine){:root{--row:clamp(23px,round(down,calc((100vh - 128px)/28),1px),34px)}}}
+@supports(height:round(down,1.5px,1px)){@media(min-width:900px) and (pointer:fine){body{--row:clamp(23px,round(down,calc((100vh - 128px)/var(--n,28)),1px),34px)}}}
 #home:disabled{border-color:var(--line);background:var(--pale);color:var(--soft)}
 </style>
 </head>
@@ -169,7 +180,8 @@ dialog::backdrop{background:#14243a80}
 
 <div id="book" class="wrap" hidden>
  <h1>2027년 고등부 출석표</h1>
- <div id="months" role="group" aria-label="달 고르기"></div>
+ <div class="top"><div id="pages" role="group" aria-label="학생, 선생님 고르기"><button type="button" id="ps">학생</button><button type="button" id="pt">선생님</button></div>
+ <div id="months" role="group" aria-label="달 고르기"></div></div>
  <main id="main"></main>
 </div>
 
@@ -223,18 +235,19 @@ const now = new Date();
 let month = now.getFullYear() === 2027 ? now.getMonth() + 1 : now.getFullYear() > 2027 ? 12 : 1;
 
 /* ---------- 이 기기에 남겨 두는 것: 마지막으로 받은 기록, 아직 못 올린 것 ---------- */
-let S = null;   // {data:{classes, students, marks, notes}, marks:{'학생|날':값}, notes:{'학생|달':글}, people:{학생:{...}}}
-const read = () => { try { const s = JSON.parse(localStorage.getItem(STORE)); if (s) { s.notes ??= {}; s.data.notes ??= {}; } return s || null; } catch { return null; } };
+let S = null;   // {data:{classes, students, staff, marks, notes, lines}, marks:{'사람|날':값}, notes:{'학생|달':글}, people:{사람:{...}}, lines:{반:이름 줄 수}}
+const read = () => { try { const s = JSON.parse(localStorage.getItem(STORE)); if (s) { s.notes ??= {}; s.lines ??= {}; s.data.notes ??= {}; s.data.staff ??= []; s.data.lines ??= {}; } return s || null; } catch { return null; } };
 const change = f => { S = read() || S; f(S); try { localStorage.setItem(STORE, JSON.stringify(S)); full = false; } catch { full = true; } };
-const waiting = () => Object.keys(S.marks).length + Object.keys(S.notes).length + Object.keys(S.people).length;
+const waiting = () => Object.keys(S.marks).length + Object.keys(S.notes).length + Object.keys(S.people).length + Object.keys(S.lines).length;
 const mark = (id, i) => S.marks[id + '|' + i] ?? (S.data.marks[id]?.[i] ?? '-');
 const note = id => S.notes[id + '|' + month] ?? S.data.notes[id]?.[month] ?? '';
-const people = () => {
-  const all = Object.fromEntries(S.data.students.map(s => [s.id, s]));
-  Object.assign(all, S.people);
-  return Object.values(all);
+const people = kind => {
+  const all = new Map((kind ? S.data.staff : S.data.students).map(s => [s.id, s]));
+  for (const s of Object.values(S.people)) if (s.kind === kind) all.set(s.id, s);
+  return [...all.values()].filter(s => (!s.from || s.from <= month) && (!s.to || month < s.to));
 };
-const roster = () => people().filter(s => (!s.from || s.from <= month) && (!s.to || month < s.to)).sort((a, b) => a.name < b.name ? -1 : a.name > b.name ? 1 : a.id < b.id ? -1 : 1);
+const roster = () => people().sort((a, b) => a.name < b.name ? -1 : a.name > b.name ? 1 : a.id < b.id ? -1 : 1);
+const staff = () => people('t');   // 적힌 차례 그대로
 
 /* ---------- 구글 시트와 주고받기 ---------- */
 let busy = false, again = false, timer = 0, wait = 0, seen = 0, trouble = '', full = false;
@@ -244,21 +257,23 @@ async function call(q) {
   if (o.error) throw o;
   return o;
 }
-const pack = o => ({ classes: o.classes, students: o.students, marks: o.marks, notes: o.notes || {} });
+const pack = o => ({ classes: o.classes, students: o.students, marks: o.marks, notes: o.notes || {}, staff: o.staff || [], lines: o.lines || {} });
 async function sync() {
   clearTimeout(timer);
   if (busy) { again = true; return; }
   busy = true; again = false; state();
-  const marks = { ...S.marks }, notes = { ...S.notes }, folk = { ...S.people }, q = { do: 'sync' };
+  const marks = { ...S.marks }, notes = { ...S.notes }, folk = { ...S.people }, lines = { ...S.lines }, q = { do: 'sync' };
   if (Object.keys(marks).length) q.marks = Object.entries(marks).map(([k, v]) => [...k.split('|'), v]);
   if (Object.keys(notes).length) q.notes = Object.entries(notes).map(([k, v]) => [...k.split('|'), v]);
   if (Object.keys(folk).length) q.people = Object.values(folk);
+  if (Object.keys(lines).length) q.lines = Object.entries(lines);
   try {
     const o = await call(q);
     change(s => {
       s.data = pack(o);
       for (const k in marks) if (s.marks[k] === marks[k]) delete s.marks[k];
       for (const k in notes) if (s.notes[k] === notes[k]) delete s.notes[k];
+      for (const k in lines) if (s.lines[k] === lines[k]) delete s.lines[k];
       for (const k in folk) if (JSON.stringify(s.people[k]) === JSON.stringify(folk[k])) delete s.people[k];
     });
     trouble = ''; wait = 0; seen = Date.now();
@@ -281,41 +296,81 @@ function state() {
 }
 
 /* ---------- 표: 엑셀 출석표와 같은 구성. 왼쪽에 고1, 오른쪽에 고2와 고3, 아래에 고등부 전체 ---------- */
-const LINES = 7;   // 반마다 이름 줄 일곱. 빈 줄은 새로 온 학생 자리
+const LINES = 7;   // 반마다 이름 줄 일곱. 빈 줄은 새로 온 학생 자리. 더 늘린 줄 수는 lines에 있다
+let page = '';   // ''는 학생, 't'는 선생님
 let rows = [], sums = [], shape = '', at = null;   // at: {id, i}
 const cols = () => DAYS.map((d, i) => [d, i]).filter(([d]) => d[0] === month);
 function draw() {
-  const list = roster(), cs = S.data.classes, k = JSON.stringify([month, cs, list]);
-  if (k !== shape) { shape = k; build(cs, list); }
+  const list = page ? staff() : roster(), cs = S.data.classes, k = JSON.stringify([page, month, cs, list, page || staff(), S.data.lines, S.lines]);
+  if (k !== shape) { shape = k; (page ? buildStaff : build)(cs, list); if (at && !cell()) pick(null); }
   paint();
 }
-function build(cs, list) {
-  const days = cols(), half = Math.ceil(cs.length / 2), th = (t, c = '') => h('th', { scope: 'col', className: c }, t);
+const th = (t, c = '') => h('th', { scope: 'col', className: c }, t);
+/* 이름 빈칸: 반마다 마음대로 더하고, 더한 빈칸은 다시 뺄 수 있다 */
+const size = (key, least) => Math.max(least, S.lines[key] ?? S.data.lines[key] ?? 0);
+function lines(key, name, n, least) {
+  const go = d => e => {
+    const was = e.currentTarget.getBoundingClientRect().top, say = e.currentTarget.ariaLabel;
+    change(s => s.lines[key] = n + d); draw(); soon();
+    const b = [...document.querySelectorAll('.more')].find(x => x.ariaLabel === say);   // 이어서 누를 수 있게 단추를 손가락 밑에 그대로 둔다
+    if (b) { b.focus({ preventScroll: true }); scrollBy({ top: b.getBoundingClientRect().top - was, behavior: 'instant' }); }
+  };
+  const b = (t, d) => h('button', { type: 'button', className: 'more', ariaLabel: `${name} ${t}`, onclick: go(d) }, t);
+  return [...n < 60 ? [b('빈칸 추가', 1)] : [], ...n > least ? [b('빈칸 빼기', -1)] : []];
+}
+/* 한 사람의 1과 0 칸들 */
+function line(s, days) {
+  const bs = days.map(([, i]) => h('button', { type: 'button', className: 'c', onclick: () => pick(s.id, i) })), r = { s, bs, sum: h('td'), txt: h('span'), days };
+  rows.push(r); return r;
+}
+const named = s => h('th', { scope: 'row', className: 'n' }, h('button', { type: 'button', ariaLabel: s.name + ' 이름과 반 고치기', onclick: () => card(s, s.cls, s.kind) }, s.name));
+const blank = (label, cls, kind) => h('th', { className: 'n' }, h('button', { type: 'button', ariaLabel: label, onclick: () => card(null, cls, kind) }));
+/* 선생님: 반 차례대로, 맡은 반이 없는 분과 빈칸은 맨 아래 */
+function buildStaff(cs, list) {
+  const days = cols(), known = cs.map(c => c.name), least = list.length + 1, n = size('*', least), free = list.filter(s => !known.includes(s.cls));
   rows = []; sums = [];
+  const body = (mine, head, blanks = 0) => h('tbody', {}, ...[...mine, ...Array(blanks).fill(null)].map((s, x) => {
+    const first = x ? [] : [h('th', { scope: 'rowgroup', rowSpan: mine.length + blanks, className: 'cls' }, ...head)];
+    if (!s) return h('tr', {}, ...first, blank('선생님 추가', '', 't'), ...days.map(() => h('td')), h('td'));
+    const r = line(s, days); return h('tr', {}, ...first, named(s), ...r.bs.map(b => h('td', {}, b)), r.sum);
+  }));
+  const tds = [...days, 0].map(() => h('td')); sums.push({ who: list.map(s => s.id), tds });
+  const groups = cs.map(c => [c, list.filter(s => s.cls === c.name)]).filter(([, m]) => m.length).map(([c, m]) => body(m, [h('b', {}, c.name)]));
+  $('main').className = 'staff'; document.body.style.setProperty('--n', n + 2);
+  $('main').replaceChildren(h('table', { ariaLabel: '선생님 출결' },
+    h('colgroup', {}, h('col', { className: 't1' }), h('col', { className: 't2' }), ...days.map(() => h('col')), h('col', { className: 't3' })),
+    h('thead', {}, h('tr', {}, th('반'), th('이름'), ...days.map(([d]) => th(d[1] + '일')), th('합계'))),
+    ...groups, body(free, lines('*', '선생님', n, least), n - list.length),
+    h('tbody', {}, h('tr', { className: 'foot end' }, h('th', { scope: 'row', colSpan: 2 }, '출석 인원'), ...tds))));
+}
+function build(cs, list) {
+  const days = cols(), half = Math.ceil(cs.length / 2), ts = staff(), tall = [0, 0];
+  const names = c => S.data.staff.length ? ts.filter(t => t.cls === c.name).map(t => t.name).join(', ') : c.teachers;
+  rows = []; sums = []; $('main').className = '';
   const wide = () => h('colgroup', {}, h('col', { className: 'w1' }), h('col', { className: 'w2' }), ...days.map(() => h('col')), h('col', { className: 'w3' }), h('col', { className: 'w4' }));
   const total = (who, label, first, last, cls = 'foot') => {
     const tds = [...days, 0].map(() => h('td')); sums.push({ who: who.map(s => s.id), tds });
     return h('tr', { className: cls }, ...first, h('th', { scope: 'row' }, label), ...tds, last);
   };
-  const side = (part, name) => h('table', { ariaLabel: name }, wide(),
+  const side = (part, name, at_) => h('table', { ariaLabel: name }, wide(),
     h('thead', {}, h('tr', {}, th('반'), th('이름'), ...days.map(([d]) => th(d[1] + '일')), th('합계'), th('심방'))),
     ...part.map((c, k) => {
-      const mine = list.filter(s => s.cls === c.name), n = Math.max(LINES, mine.length + (mine.length >= LINES)), group = h('th', { scope: 'rowgroup', rowSpan: n + 1, className: 'cls' }, h('b', {}, c.name), h('span', {}, c.teachers ? c.teachers + ' 선생님' : ''));
+      const mine = list.filter(s => s.cls === c.name), least = Math.max(LINES, mine.length + (mine.length >= LINES)), n = size(c.name, least), t = names(c), group = h('th', { scope: 'rowgroup', rowSpan: n + 1, className: 'cls' }, h('b', {}, c.name), h('span', {}, t ? t + ' 선생님' : ''), ...lines(c.name, c.name, n, least));
+      tall[at_] += n + 1;
       const trs = Array.from({ length: n }, (_, x) => {
         const s = mine[x], first = x ? [] : [group];
-        if (!s) return h('tr', {}, ...first, h('th', { className: 'n' }, h('button', { type: 'button', ariaLabel: c.name + ' 학생 추가', onclick: () => card(null, c.name) })), ...days.map(() => h('td')), h('td'), h('td'));
-        const bs = days.map(([, i]) => h('button', { type: 'button', className: 'c', onclick: () => pick(s.id, i) })), sum = h('td'), txt = h('span');
-        rows.push({ s, bs, sum, txt, days });
-        return h('tr', {}, ...first, h('th', { scope: 'row', className: 'n' }, h('button', { type: 'button', ariaLabel: s.name + ' 이름과 반 고치기', onclick: () => card(s) }, s.name)), ...bs.map(b => h('td', {}, b)), sum,
+        if (!s) return h('tr', {}, ...first, blank(c.name + ' 학생 추가', c.name), ...days.map(() => h('td')), h('td'), h('td'));
+        const { bs, sum, txt } = line(s, days);
+        return h('tr', {}, ...first, named(s), ...bs.map(b => h('td', {}, b)), sum,
           h('td', { className: 'v' }, h('button', { type: 'button', ariaLabel: `${s.name} ${month}월 심방`, onclick: () => visit(s) }, txt)));
       });
       return h('tbody', {}, ...trs, total(mine, '출석 인원', [], k < part.length - 1 ? h('th', { className: 'again', ariaHidden: 'true' }, '심방') : h('td')));
     }));
   const here = list.filter(s => cs.some(c => c.name === s.cls)), no = () => h('td', { className: 'none' });
-  $('main').replaceChildren(side(cs.slice(0, half), cs.slice(0, half).map(c => c.name).join(', ')), side(cs.slice(half), cs.slice(half).map(c => c.name).join(', ')),
+  $('main').replaceChildren(side(cs.slice(0, half), cs.slice(0, half).map(c => c.name).join(', '), 0), side(cs.slice(half), cs.slice(half).map(c => c.name).join(', '), 1),
     h('table', { className: 'all', ariaLabel: '고등부 전체' }, wide(), h('tbody', {},
       total(here.filter(s => s.sex === 'm'), '남자', [h('th', { scope: 'rowgroup', rowSpan: 3, className: 'cls' }, '고등부 전체')], no()), total(here.filter(s => s.sex === 'f'), '여자', [], no()), total(here, '총합', [], no(), 'foot end'))));
-  if (at && !cell()) pick(null);
+  document.body.style.setProperty('--n', Math.max(tall[0] + 1, tall[1] + 4));
 }
 const put = (td, n) => { td.textContent = n; td.classList.toggle('zero', !n); };
 function paint() {
@@ -341,7 +396,9 @@ function tabs() {
   const box = $('months');
   if (!box.children.length) for (let m = 1; m <= 12; m++) box.append(h('button', { type: 'button', onclick: () => { if (m === month) return; pick_(); month = m; tabs(); if (S) draw(); } }, m + '월'));
   [...box.children].forEach((b, i) => b.setAttribute('aria-pressed', i + 1 === month));
+  $('ps').setAttribute('aria-pressed', !page); $('pt').setAttribute('aria-pressed', !!page);
 }
+for (const [b, p] of [['ps', ''], ['pt', 't']]) $(b).onclick = () => { if (p === page) return; pick_(); page = p; tabs(); if (S) draw(); };
 
 /* ---------- 1과 0 넣기: 한 칸을 고르면 같은 날 다음 학생으로 저절로 내려간다 ---------- */
 const touch = matchMedia('(any-pointer:coarse)');
@@ -353,7 +410,7 @@ function pick(id, i) {
   document.body.classList.toggle('typing', !!b && touch.matches); $('pad').hidden = !b || !touch.matches;
   if (b) {
     const r = rows[row()], d = DAYS[i];
-    $('pname').textContent = r.s.name; $('pday').textContent = `${r.s.cls}, ${d[0]}월 ${d[1]}일`;
+    $('pname').textContent = r.s.name; $('pday').textContent = `${r.s.cls ? r.s.cls + ', ' : ''}${d[0]}월 ${d[1]}일`;
     b.focus({ preventScroll: true });
     const q = b.getBoundingClientRect(), low = innerHeight - $('pad').offsetHeight - 50, calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
     if (q.top < 70 || q.bottom > low) scrollBy({ top: q.top - (70 + low) / 2 + q.height, behavior: calm ? 'auto' : 'smooth' });
@@ -370,7 +427,7 @@ function type(v) {
   const { id, i } = at, k = id + '|' + i;
   if (mark(id, i) !== v) { change(s => { s.marks[k] = v; if ((s.data.marks[id]?.[i] ?? '-') === v && !busy) delete s.marks[k]; }); if (waiting()) soon(); }
   if (v === '-') return paint();
-  if (!move(1)) { const d = DAYS[i]; pick(null); toast(`${d[0]}월 ${d[1]}일 마지막 학생까지 넣었습니다.`); }
+  if (!move(1)) { const d = DAYS[i]; pick(null); toast(`${d[0]}월 ${d[1]}일 마지막 ${page ? '선생님' : '학생'}까지 넣었습니다.`); }
 }
 // 손가락을 떼기를 기다리지 않고 닿는 순간 적는다. 화면 읽기 도구처럼 누르기만 보내는 경우에는 onclick이 적는다
 for (const [b, v] of [['k1', '1'], ['k0', '0'], ['kx', '-']]) { let hit = 0; $(b).onpointerdown = e => { e.preventDefault(); if (e.isPrimary && e.button === 0) { hit = e.timeStamp; type(v); } }; $(b).onclick = e => { if (!hit || e.timeStamp - hit > 1500) type(v); hit = 0; }; }
@@ -387,7 +444,7 @@ addEventListener('keydown', e => {
 });
 
 /* ---------- 심방, 학생 추가, 이름과 반 고치기, 명단에서 빼기 ---------- */
-let now_ = null, tick;
+let now_ = null, kind_, tick;
 function toast(t, undo) {
   const e = $('toast'); e.firstElementChild.textContent = t; e.lastElementChild.hidden = !undo; e.lastElementChild.onclick = () => { undo(); e.hidden = true; };
   e.hidden = false; clearTimeout(tick); tick = setTimeout(() => e.hidden = true, undo ? 12000 : 4000);
@@ -401,11 +458,11 @@ $('vform').onsubmit = e => {
 $('vno').onclick = () => $('visit').close();
 const sex = () => document.querySelector('#csex input:checked')?.value || '';
 const keep = s => { change(o => o.people[s.id] = s); draw(); soon(); };
-function card(s, cls) {
-  pick(null); now_ = s;
-  $('chead').textContent = s ? '이름과 반 고치기' : '학생 추가'; $('cname').value = s?.name ?? ''; $('cerr').hidden = true;
-  $('cclass').replaceChildren(...S.data.classes.map(c => h('option', { value: c.name }, c.name))); $('cclass').value = s?.cls ?? cls;
-  $('csex').hidden = !!s?.sex; for (const x of document.querySelectorAll('#csex input')) x.checked = false;
+function card(s, cls, kind) {
+  pick(null); now_ = s; kind_ = kind;
+  $('chead').textContent = s ? '이름과 반 고치기' : kind ? '선생님 추가' : '학생 추가'; $('cname').value = s?.name ?? ''; $('cerr').hidden = true;
+  $('cclass').replaceChildren(...kind ? [h('option', { value: '' }, '맡은 반 없음')] : [], ...S.data.classes.map(c => h('option', { value: c.name }, c.name))); $('cclass').value = cls; if ($('cclass').selectedIndex < 0) $('cclass').selectedIndex = 0;
+  $('csex').hidden = !!kind || !!s?.sex; for (const x of document.querySelectorAll('#csex input')) x.checked = false;
   $('cdrop').hidden = !s; $('cdrop').textContent = month + '월부터 명단에서 빼기';
   $('card').showModal(); $('cname').focus();
 }
@@ -413,15 +470,15 @@ $('cform').onsubmit = e => {
   e.preventDefault();
   const name = $('cname').value.trim().replace(/\s+/g, ' '), cls = $('cclass').value, bad = t => { $('cerr').textContent = t; $('cerr').hidden = false; };
   if (!name) return bad('이름을 적어 주세요.');
-  if (roster().some(s => s.name === name && s.cls === cls && s.id !== now_?.id)) return bad('같은 반에 같은 이름이 있습니다. 구분할 수 있게 적어 주세요.');
-  if (!now_ && !sex()) return bad('남자와 여자 가운데 하나를 골라 주세요. 남자, 여자 합계를 계산할 때만 쓰입니다.');
-  const mf = now_?.sex || sex();
+  if (people(kind_).some(s => s.name === name && s.cls === cls && s.id !== now_?.id)) return bad((cls ? '같은 반에 ' : '') + '같은 이름이 있습니다. 구분할 수 있게 적어 주세요.');
+  if (!kind_ && !now_ && !sex()) return bad('남자와 여자 가운데 하나를 골라 주세요. 남자, 여자 합계를 계산할 때만 쓰입니다.');
+  const mf = now_?.sex || sex(), id = (kind_ || 'n') + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
   $('card').close();
-  if (!now_) keep({ id: 'n' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), cls, name, from: month, to: 0, sex: mf });
-  else if (name !== now_.name || cls !== now_.cls || mf !== (now_.sex || '')) keep({ ...now_, name, cls, sex: mf });
+  if (!now_) keep(kind_ ? { id, cls, name, from: month, to: 0, kind: kind_ } : { id, cls, name, from: month, to: 0, sex: mf });
+  else if (name !== now_.name || cls !== now_.cls || mf !== (now_.sex || '')) keep(kind_ ? { ...now_, name, cls } : { ...now_, name, cls, sex: mf });
 };
 $('cno').onclick = () => $('card').close();
-$('cdrop').onclick = () => { const s = now_; $('card').close(); keep({ ...s, to: month }); toast(`${s.name} 학생을 ${month}월부터 뺐습니다.`, () => keep(s)); };
+$('cdrop').onclick = () => { const s = now_; $('card').close(); keep({ ...s, to: month }); toast(`${s.name} ${kind_ ? '선생님' : '학생'}을 ${month}월부터 뺐습니다.`, () => keep(s)); };
 
 /* ---------- 열기: 주소만 알면 바로 열린다 ---------- */
 const pick_ = () => { at = null; $('pad').hidden = true; document.body.classList.remove('typing'); };
@@ -430,7 +487,7 @@ async function first() {
   $('gate').hidden = true; $('book').hidden = $('state').hidden = false; $('state').textContent = '불러오는 중'; tabs();
   try {
     const o = await call({ do: 'sync', fast: 1 });
-    S = { data: pack(o), marks: {}, notes: {}, people: {} }; seen = Date.now(); change(() => {});
+    S = { data: pack(o), marks: {}, notes: {}, people: {}, lines: {} }; seen = Date.now(); change(() => {});
     navigator.storage?.persist?.().catch(() => {});
     show(); sync();   // 기억해 둔 답으로 먼저 보여 주고 곧바로 시트와 맞춘다
   } catch { $('book').hidden = $('state').hidden = true; $('gate').hidden = false; }
